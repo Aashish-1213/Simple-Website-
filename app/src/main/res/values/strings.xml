@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Luminary</string>
+    <string name="studio_tagline">Digital Craft &amp; Product Architecture</string>
+    <string name="nav_work">Work</string>
+    <string name="nav_capabilities">Capabilities</string>
+    <string name="nav_pricing">Pricing</string>
+    <string name="nav_journal">FAQ</string>
+    <string name="nav_contact">Contact</string>
+    <string name="cta_start_project">Start Project</string>
+    <string name="cta_explore_work">Explore Work</string>
+    <string name="hero_badge">2026 PRODUCT STUDIO • Q1 AVAILABILITY OPEN</string>
+    <string name="hero_headline">Crafting digital products that feel effortless.</string>
+    <string name="hero_subtitle">We partner with ambitious founders and product teams to design crisp interfaces, resilient design systems, and flagship mobile &amp; web experiences.</string>
+    <string name="footer_copyright">© 2026 Luminary Studio. Crafted with precision.</string>
+</resources>
